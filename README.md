@@ -1,5 +1,4 @@
 # WordWise
-# WordWise 📖
 
 WordWise is a dictionary app I made with SwiftUI. You type in a word and it shows you how to say it, what it means, and some example sentences. You can filter by noun, verb, or adjective and save words you like. It gets all the info from the Free Dictionary API.
 
