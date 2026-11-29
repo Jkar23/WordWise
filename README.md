@@ -6,6 +6,13 @@ WordWise is a dictionary app I made with SwiftUI. You type in a word and it show
 
 <img width="362" height="577" alt="image" src="https://github.com/user-attachments/assets/f2a4b890-51fa-48c0-8a36-b7be5de222d2" />
 
+<img width="399" height="576" alt="image" src="https://github.com/user-attachments/assets/19f952f4-0ee5-48af-9f66-73d80e2a1ada" />
+
+<img width="400" height="597" alt="image" src="https://github.com/user-attachments/assets/e1ee600d-83f9-4fdd-8aa1-974ba7fd3a00" />
+
+<img width="404" height="601" alt="image" src="https://github.com/user-attachments/assets/3af0329c-b17a-406a-944d-770f18fcd8ce" />
+
+
 
 | Home | Search Results | Filtered by Verb | Favorites |
 |------|----------------|------------------|-----------|
