@@ -4,7 +4,8 @@ WordWise is a dictionary app I made with SwiftUI. You type in a word and it show
 
 ## Screenshots
 
-<!-- Replace these with your own screenshots (drag them into the GitHub editor or put them in a /screenshots folder) -->
+<img width="362" height="577" alt="image" src="https://github.com/user-attachments/assets/f2a4b890-51fa-48c0-8a36-b7be5de222d2" />
+
 
 | Home | Search Results | Filtered by Verb | Favorites |
 |------|----------------|------------------|-----------|
